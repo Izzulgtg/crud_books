@@ -2,7 +2,6 @@
 include 'db.php';
 $id = $_GET['id'];
 
-// Ambil data lama
 $result = mysqli_query($conn, "SELECT * FROM books WHERE id=$id");
 $row = mysqli_fetch_assoc($result);
 
@@ -48,3 +47,4 @@ if (isset($_POST['submit'])) {
 </form>
 
 <a href="index.php">Kembali</a>
+
